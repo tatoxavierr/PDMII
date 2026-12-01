@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ProjetoPDMII</string>
+    <string name="open">Abrir</string>
+    <string name="close">Fechar</string>
+    <string name="oi">Bem vindo a Tela Home</string>
+    <string name="navigation_drawer_open">Abrir menu de navegação</string>
+    <string name="navigation_drawer_close">Fechar menu de navegação</string>
+</resources>

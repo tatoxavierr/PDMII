@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="170dp"
+    android:background="#292626"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <ImageView
+        android:id="@+id/imgCabecalio"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:contentDescription="Perfil Desenvolvedor"
+        app:srcCompat="@drawable/account_circle_24px"
+        app:tint="#F5EEE3" />
+
+    <TextView
+        android:id="@+id/txtNomeCabecalio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="serif"
+        android:text="Midwest Emo App"
+        android:textColor="#F5EEE3"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtSubtituloCabecalio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Desenvolvido por Tato (PDM II)"
+        android:textColor="#B9AFA3"
+        android:textSize="12sp" />
+
+</LinearLayout>
